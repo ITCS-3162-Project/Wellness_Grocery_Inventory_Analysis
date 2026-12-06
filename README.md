@@ -24,3 +24,5 @@ This project analyzes the nutritional composition of grocery inventory items usi
 
 # Team Documentation
 Google Docs: https://docs.google.com/document/d/1zsJ9dZ6cXQCFlXfu5XEbyKFX7_CKQJsCjLviN5czQJo/edit?usp=sharing
+
+^^ Includes controbition log 
